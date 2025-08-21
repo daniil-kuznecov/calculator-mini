@@ -1,0 +1,18 @@
+@font-face {
+  font-family: "racing-regular";
+  src: url("../assets/fonts/RacingSansOne-Regular.ttf") format("truetype");
+}
+
+.text-regular {
+  font-family: 'racing-regular', sans-serif;
+}
+
+body {
+  margin: 0;
+  background-image: url('../theme/math-wallpaper.jpg');
+}
+
+* {
+  font-family: 'text-regular', sans-serif;
+  font-size: 30px;
+}
